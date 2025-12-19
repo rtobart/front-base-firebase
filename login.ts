@@ -6,8 +6,8 @@ import { callApi } from './api-client.js';
 async function main() {
   // 1️⃣ login firebase
   const user = await login(
-    'test@mail.com',
-    'password123',
+    'newuser2@mail.com',
+    'PasswordSegura123#',
   );
 
   // 2️⃣ obtener token

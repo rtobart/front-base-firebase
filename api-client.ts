@@ -1,5 +1,6 @@
 // api-client.js
 export async function callApi(token: any, path: any, options: any = {}) {
+  console.log('Llamando a API:', `${process.env.API_URL}${path}`);
   const res = await fetch(
     `${process.env.API_URL}${path}`,
     {
